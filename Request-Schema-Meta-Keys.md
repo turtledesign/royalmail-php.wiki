@@ -1,0 +1,1 @@
+Keys used in YAML schema files to convert input arrays to the format required by the request connector being used.
