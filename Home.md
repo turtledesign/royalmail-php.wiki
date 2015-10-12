@@ -1,5 +1,3 @@
-# Documents
-
 ## Basic Usage
 
 All interaction with the API module is done via the RoyalMail class.  By default it operates in a 'fake it while you make it' development mode, with no live contact made with the Royal Mail API server.  
