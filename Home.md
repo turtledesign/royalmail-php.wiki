@@ -8,6 +8,9 @@ The request parameters _are_ validated, however, and parsed against the WSDL to 
 
 Additionally there is a development helper module which (so far) provides valid request parameter arrays to allow easy access to all the available responses.
 
+### Development example
+> Code available as a PHPUnit test in ~/examples/BasicUsageTest.php 
+
 ```php
     // Create an instance of the main entry/dispatcher class.
     $interface  = new RoyalMail\RoyalMail;
