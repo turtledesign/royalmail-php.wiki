@@ -1,4 +1,4 @@
- * [Home - Basic Usage](https://github.com/turtledesign/royalmail-php/wiki)
+ * [__Home__ - Basic Usage](https://github.com/turtledesign/royalmail-php/wiki)
  * [__Requests__ (overview)](link)
   * [integrationHeader](link)
   * [createShipment](link)
