@@ -1,9 +1,11 @@
 
 
-## keys
-cancelShipments:
-    _key: ~/shipmentNumber
-    _multiple: { min: 1 }
-    _help: "The shipment number to be cancelled"
-    _validate:
-      Length: { max: 13 }
+### keys
+---
+ * __integrationHeader__
+  * nested, see [integrationHeader](link)
+
+
+ * __cancelShipments:__ 
+  * The shipment number/s to be cancelled 
+  * (array, max length: 13)
