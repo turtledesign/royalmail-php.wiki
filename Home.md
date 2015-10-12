@@ -15,12 +15,15 @@ Additionally there is a development helper module which (so far) provides valid 
     // Get a copy of the development helper utility.
     $dev_helper = $interface->getDevelopmentHelper();
 
-    // Valid parameters for the action given. Currently available for actions listed in ~/tests/resources/requests
+    // Valid parameters for the action given. 
+    // Currently available for actions listed in ~/tests/resources/requests
     $req_params = $dev_helper->getSampleRequest('cancelShipment');
 
-    // "Send" the request and return the interpreted response. In development mode just loads the RM supplied
+    // "Send" the request and return the interpreted response. 
+    // In development mode just loads the RM supplied
     //  sample XML for the given action (files in ~reference/responses)
     $response = $interface->cancelShipment($req_params);
 
-    echo $response['cancelled_shipments'][0] . "\n"; // will display RQ221150275GB
+    // Will display RQ221150275GB
+    echo $response['cancelled_shipments'][0] . "\n"; 
 ```
