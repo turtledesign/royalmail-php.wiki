@@ -20,8 +20,8 @@ Additionally there is a development helper module which (so far) provides valid 
     $req_params = $dev_helper->getSampleRequest('cancelShipment');
 
     // "Send" the request and return the interpreted response. 
-    // In development mode just loads the RM supplied
-    //  sample XML for the given action (files in ~reference/responses)
+    // In development mode this just loads the RM supplied
+    // sample XML for the given action (files in ~reference/responses)
     $response = $interface->cancelShipment($req_params);
 
     // Will display RQ221150275GB
