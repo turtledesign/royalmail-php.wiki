@@ -7,3 +7,20 @@ The responses returned are from the sample files provided by RM and don't change
 The request parameters _are_ validated, however, and parsed against the WSDL to verify they fit the required schema.
 
 Additionally there is a development helper module which (so far) provides valid request parameter arrays to allow easy access to all the available responses.
+
+```php
+    // Create an instance of the main entry/dispatcher class.
+    $interface  = new RoyalMail\RoyalMail;
+
+    // Get a copy of the development helper utility.
+    $dev_helper = $interface->getDevelopmentHelper();
+
+    // Valid parameters for the action given. Currently available for actions listed in ~/tests/resources/requests
+    $req_params = $dev_helper->getSampleRequest('cancelShipment');
+
+    // "Send" the request and return the interpreted response. In development mode just loads the RM supplied
+    //  sample XML for the given action (files in ~reference/responses)
+    $response = $interface->cancelShipment($req_params);
+
+    echo $response['cancelled_shipments'][0] . "\n"; // will display RQ221150275GB
+```
