@@ -1,5 +1,5 @@
  * [__Home__ - Basic Usage](https://github.com/turtledesign/royalmail-php/wiki)
- * [__Authentification__](https://github.com/turtledesign/royalmail-php/wiki)
+ * [__Authentification__](https://github.com/turtledesign/royalmail-php/wiki/Authentification)
  * __Requests__
   * createShipment]
   * [cancelShipment](https://github.com/turtledesign/royalmail-php/wiki/cancelShipment-Request)
