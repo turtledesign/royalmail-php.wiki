@@ -4,7 +4,7 @@ Authentification details are specified when instantiating a new instance of the 
 
 
 ```php
-    $interface  = new RoyalMail\RoyalMail([
+    $interface  = new \RoyalMail\RoyalMail([
       'application_id' => '9876543210',
       'transaction_id' => 'your-shipment-number',
       'username'       => 'your-username',
@@ -15,11 +15,11 @@ Authentification details are specified when instantiating a new instance of the 
     ]);
 ```
 
-It is also possible to configure (or update) the details after instantiation.  The details are required before any remote connection (not in development mode).
+It is also possible to configure (or update) the details after instantiation.  The details are required before any remote connection (i.e. not in development mode).
 
 
 ```php
-    $interface  = new RoyalMail\RoyalMail;
+    $interface  = new \RoyalMail\RoyalMail;
 
     $interface->configure([
       'application_id' => '9876543210',
@@ -37,7 +37,7 @@ The transaction ID is your order/shipment reference and should contain only the 
 If multiple API calls are being made in the same session then new transaction ids can be submitted with each as part of the action parameter array.
 
 ```php
-    $interface  = new RoyalMail\RoyalMail([
+    $interface  = new \RoyalMail\RoyalMail([
       'application_id' => '9876543210',
       'transaction_id' => 'your-shipment-number',
       'username'       => 'your-username',

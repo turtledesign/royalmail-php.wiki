@@ -13,7 +13,7 @@ Additionally there is a development helper module which (so far) provides valid 
 
 ```php
     // Create an instance of the main entry/dispatcher class.
-    $interface  = new RoyalMail\RoyalMail;
+    $interface  = new \RoyalMail\RoyalMail;
 
     // Get a copy of the development helper utility.
     $dev_helper = $interface->getDevelopmentHelper();
