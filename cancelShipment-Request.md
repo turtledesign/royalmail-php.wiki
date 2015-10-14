@@ -1,8 +1,16 @@
+### Example
 
+```php
+    $response = $interface->cancelShipment([
+      'cancelShipments' => [
+        'RQ221150289GB',
+        'RQ221150290GB',
+      ]
+    ]);
+```
 
-### keys
+### Keys
 ---
-
  * __cancelShipments:__ 
   * The shipment number/s to be cancelled 
   * (array, max length: 13)
