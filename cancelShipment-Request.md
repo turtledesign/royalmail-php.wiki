@@ -1,5 +1,5 @@
 ### Example
-
+---
 ```php
     $response = $interface->cancelShipment([
       'cancelShipments' => [
