@@ -5,6 +5,7 @@ Authentification details are specified when instantiating a new instance of the 
 
 ```php
     $interface  = new \RoyalMail\RoyalMail([
+      'mode'           => 'onboarding', // or 'live' once all required tests are passed and switching to production use.
       'application_id' => '9876543210',
       'transaction_id' => 'your-shipment-number',
       'username'       => 'your-username',
@@ -22,6 +23,7 @@ It is also possible to configure (or update) the details after instantiation.  T
     $interface  = new \RoyalMail\RoyalMail;
 
     $interface->configure([
+      'mode'           => 'onboarding',
       'application_id' => '9876543210',
       'transaction_id' => 'your-shipment-number',
       'username'       => 'your-username',
@@ -38,6 +40,7 @@ If multiple API calls are being made in the same session then new transaction id
 
 ```php
     $interface  = new \RoyalMail\RoyalMail([
+      'mode'           => 'onboarding',
       'application_id' => '9876543210',
       'transaction_id' => 'your-shipment-number',
       'username'       => 'your-username',
