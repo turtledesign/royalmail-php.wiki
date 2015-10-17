@@ -4,7 +4,7 @@ It is possible to split up the request process in development mode to test thing
 ### Stage by Stage Example
 ```php
 
-// Config details required to generate security header - dummy values can be used.
+// Config details required to generate auth header, dummy values can be used.
 $interface  = new \RoyalMail\RoyalMail([ 
       'application_id' => '9876543210',
       'transaction_id' => '1234',
