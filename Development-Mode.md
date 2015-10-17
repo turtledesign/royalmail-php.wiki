@@ -12,29 +12,41 @@ $interface  = new \RoyalMail\RoyalMail([
       'password'       => 'password',
     ]);
 
-$sample_params = $interface->getDevelopmentHelper()->getSampleRequest('createShipment');
+$sample_params = $interface
+                   ->getDevelopmentHelper()
+                   ->getSampleRequest('createShipment');
 
-print_r($sample_params);  // Example of expected input format for the createShipment action.
 
+// Example of expected input format for the createShipment action.
+print_r($sample_params);  
+
+
+// Values are validated and filtered, including default + auto values. 
 $built_params = $interface->buildRequest('createShipment', $sample_params);
 
-print_r($built_params); // Input mapped to the format required for the SOAP WSDL.
-                          // Values are validated and filtered, including default + auto values. 
 
-$connector = $interface->getConnector();
+// Input mapped to the format required for the SOAP WSDL.
+print_r($built_params); 
+                          
 
+$connector     = $interface->getConnector();
 $raw_response  = $connector->request('createShipment', $built_params);
 
+
 // The actual Soap XML that would be sent to the remote system.
+// This will include the soap auth headers if a username and password were given above.
 print_r($connector->getAPIFormattedRequest());
 
 
-// The PHP SoapClient interpreted response - XML converted into a structure of StdObject/s and arrays.
+// The PHP SoapClient interpreted response 
+//   - XML converted into a structure of StdObject/s and arrays.
 print_r($raw_response);
+
 
 $response = $interface->interpretResponse('createShipment', $raw_response);
 
-// The mapped/simplified response in array format (n.b. may contain objects for values such as DateTime/s).
+// The mapped/simplified response in array format 
+// (n.b. may contain objects for values such as DateTime/s).
 print_r($response->asArray());
 
 ```
