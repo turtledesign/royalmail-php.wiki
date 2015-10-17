@@ -1,4 +1,4 @@
-## Debugging
+## Debugging Connection Errors
 
 If an exception is thrown while making the SOAP request then `$response->succeeded()` should return FALSE, 
 additionally `$response->hasDebugInfo()` will return TRUE and there will be a message in `$response->getErrors()`
