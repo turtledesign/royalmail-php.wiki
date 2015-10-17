@@ -1,6 +1,7 @@
 ## Debugging
 
-If an exception is thrown making the SOAP request then `$response->succeeded()` should return false, additionally `$response->hasDebugInfo()` will return TRUE.
+If an exception is thrown while making the SOAP request then `$response->succeeded()` should return FALSE, 
+additionally `$response->hasDebugInfo()` will return TRUE and there will be a message in `$response->getErrors()`
 
 `$response->getDebugInfo()` returns an instance of \RoyalMail\Exceptions\ResponseException.
 
@@ -19,22 +20,30 @@ $response->hasDebugInfo(); // returns TRUE
 
 $debug_info = $response->getDebugInfo();
 
-$debug_info->getMessage();         // Failure message (from SoapFault exception).
+// Failure message (from SoapFault exception).
+$debug_info->getMessage();         
 
-$debug_info->getConfig();          // Configurations settings used to initialise the SOAP connection.
+// Configurations settings used to initialise the SOAP connection.
+$debug_info->getConfig();          
 
-$debug_info->getRequestInput();    // The request parameter array used to create the API action request.
+// The request parameter array used to create the API action request.
+$debug_info->getRequestInput(); 
 
-$debug_info->getSentRequest();     // The SOAP XML as actually sent to the remote endpoint, including auth headers.
+// The SOAP XML as actually sent to the remote endpoint, including auth headers.
+$debug_info->getSentRequest();    
 
-$debug_info->getSentHeaders();     // Protocol headers (e.g. proxy and login/pass for basic auth) - not used by RM.
+// Protocol headers (e.g. proxy and login/pass for basic auth) - not used by RM.
+$debug_info->getSentHeaders();   
 
-$debug_info->getResponse();        // Raw XML response from API
+// Raw XML response from API
+$debug_info->getResponse();        
 
-$debug_info->getResponseHeaders(); // Protocol headers from remote server.
+// Protocol headers from remote server.
+$debug_info->getResponseHeaders(); 
 
-$debug_info->getSoapFault();       // Returns the SoapFault exception caused by the connection failure
-                                   // can use ususal Exception methods such as...
+// Returns the SoapFault exception caused by the connection failure
+$debug_info->getSoapFault();       
                                    
+// can use ususal Exception methods such as...
 $debug_info->getSoapFault()->getTraceAsString();
 ```
