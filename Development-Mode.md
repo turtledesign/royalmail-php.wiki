@@ -34,7 +34,7 @@ $raw_response  = $connector->request('createShipment', $built_params);
 
 
 // The actual Soap XML that would be sent to the remote system.
-// This will include the soap auth headers if a username and password were given above.
+// Will include the soap auth headers if username and password were given.
 print_r($connector->getAPIFormattedRequest());
 
 
