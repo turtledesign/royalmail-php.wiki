@@ -52,7 +52,7 @@ print_r($response->asArray());
 
 ```
 
-Alternatively, to get the response as an array of purely string values, i.e. no DateTime objects 
+Alternatively, to get the response as an array of purely scalar values, i.e. no DateTime objects 
 or decoded binaries (they will be base 64 encoded):
 
 ```php
