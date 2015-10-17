@@ -4,3 +4,4 @@
   * [createShipment](https://github.com/turtledesign/royalmail-php/wiki/createShipment-Request)
   * [cancelShipment](https://github.com/turtledesign/royalmail-php/wiki/cancelShipment-Request)
  * __Responses__ (overview)
+  * [Debugging](https://github.com/turtledesign/royalmail-php/wiki/Debugging-Responses)
