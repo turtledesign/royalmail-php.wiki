@@ -57,7 +57,10 @@ or decoded binaries (they will be base 64 encoded):
 
 ```php
 
-$response = $interface->interpretResponse('createShipment', $raw_response, ['params' => ['text_only' => TRUE]]);
+$response = $interface->interpretResponse(
+              'createShipment', 
+              $raw_response, ['params' => ['text_only' => TRUE]]
+            );
 
 // As above but text only.
 print_r($response->asArray());
