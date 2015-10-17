@@ -46,7 +46,20 @@ print_r($raw_response);
 $response = $interface->interpretResponse('createShipment', $raw_response);
 
 // The mapped/simplified response in array format 
-// (n.b. may contain objects for values such as DateTime/s).
+// (n.b. may contain objects for values such as DateTime/s & decoded binaries).
+print_r($response->asArray());
+
+
+```
+
+Alternatively, to get the response as an array of purely string values, i.e. no DateTime objects 
+or decoded binaries (they will be base 64 encoded):
+
+```php
+
+$response = $interface->interpretResponse('createShipment', $raw_response, ['params' => ['text_only' => TRUE]]);
+
+// As above but text only.
 print_r($response->asArray());
 
 ```
