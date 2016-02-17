@@ -16,6 +16,7 @@
           'postTown'     => 'Edinburgh',
           'postcode'     => 'Eh10 4Bf',
         ],
+      ]
     ]);
 ```
 
